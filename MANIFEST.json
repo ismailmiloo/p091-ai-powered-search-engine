@@ -1,0 +1,16 @@
+{
+  ".gitignore": "47f362acd4c74d802513a4f826de9fd11b646217b824a9d8593753c40e0b7d35",
+  "corpus.json": "663151b213f264d3a8cf3e6ba8181257eba5bfe26bd2ab00f78000df0cd27a68",
+  "CRITERIA.json": "2544f5e08f091af2775c7929026a82f0dfecbfde32c527398504507671e313b3",
+  "DEMO.md": "eee59e423cbee01f68b12d0d3e6da3dca3bc16f16e73ae2b763bc6e1809408aa",
+  "example.py.txt": "ccf44ec6f6e9a671f61db3d6c2434488ec8e393ba7550124498990f56d902c3b",
+  "LICENSE": "f6a1c23ac863f872e6bdef5d1c25545f73bd67a2b4ffc84cde7a4caada978c0e",
+  "NOTICE.md": "f84d1adb5a64a6fd16ef0ddb7e8e60c326f4fe480c01b79723c30cba96ef6372",
+  "README.md": "7d541da81f88d9becf259f2f18fc86eb21d81b94e43a833f868d62c21ef382c3",
+  "RELEASE-CONTRIBUTIONS-LICENSE.txt": "80de1a92733a702c82c8acea53a8948fd84f6ca04e972c16aa13cfd68b8b3714",
+  "retrieval.py": "e30fabb189d04df42150bf2f838843cd76c164c9cd97c66aea08372c39fa5320",
+  "SOURCE-PROVENANCE.json": "cbc61d95008e4999f48222e7b4cdbeba6d41f2a1eca0e374863c888d1af5f01c",
+  "test_lexical.py": "6dbf460db10cb2717eeed1091690cd60f1e0fe86a8b9291b1d05c8231ddbf0a0",
+  "test_metrics.py": "cbd6be00b0cb0985e1bd7124896bc1e93d6f5a6e4288586a1d0daaaed58f9453",
+  "docs/ORIGINAL-PACKAGE-README.md": "e991d8e2fcb9394db541ccf5e70b8b8644c99fa9f6cb3e782b12fae36ee6ff7f"
+}

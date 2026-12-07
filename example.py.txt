@@ -1,0 +1,2 @@
+from pathlib import Path; import json; from retrieval import Store; data=json.loads(Path('corpus.json').read_text());
+with Store(data['documents']) as s: print(json.dumps(s.search('standard shipping','public',5),indent=2))

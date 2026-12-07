@@ -1,0 +1,14 @@
+{
+  "method": "Search owned corpus and compare lexical baseline before semantic additions",
+  "metric": "nDCG at 10, recall at 5 and p95 latency",
+  "threshold_policy": "Exact deterministic invariants must pass; empirical task threshold and frozen held-out oracle must be approved before training/evaluation, not chosen after results.",
+  "test_ids": [
+    "P091-independent-original-method"
+  ],
+  "registry_status": "PASS",
+  "accepted_scope": "Owned synthetic offline educational task; no new model predictions Independent source/method and live finite tool/runtime checks; no native-profile learning, production authentication or external effects claimed.",
+  "receipt_execution_this_review": "NOT_RUN",
+  "receipt_kind": "parent-reviewed-original-finite-method",
+  "current_inspected_hash_matches": 5,
+  "current_inspected_hash_mismatches": []
+}

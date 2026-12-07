@@ -1,0 +1,39 @@
+{
+  "id": "P091",
+  "copied_files": [
+    {
+      "path": "retrieval.py",
+      "source": "Agent-Learning-Lab/full-completion/D-agents-retrieval/snapshots/retrieval-p091.py",
+      "sha256": "e30fabb189d04df42150bf2f838843cd76c164c9cd97c66aea08372c39fa5320",
+      "transform": "none; byte-exact"
+    },
+    {
+      "path": "corpus.json",
+      "source": "Agent-Learning-Lab/full-completion/D-agents-retrieval/corpus.json",
+      "sha256": "663151b213f264d3a8cf3e6ba8181257eba5bfe26bd2ab00f78000df0cd27a68",
+      "transform": "none; byte-exact"
+    },
+    {
+      "path": "test_lexical.py",
+      "source": "Agent-Learning-Lab/full-completion/D-agents-retrieval/test_lexical.py",
+      "sha256": "6dbf460db10cb2717eeed1091690cd60f1e0fe86a8b9291b1d05c8231ddbf0a0",
+      "transform": "none; byte-exact"
+    },
+    {
+      "path": "LICENSE",
+      "source": "Agent-Learning-Lab/full-completion/D-agents-retrieval/LICENSE",
+      "sha256": "f6a1c23ac863f872e6bdef5d1c25545f73bd67a2b4ffc84cde7a4caada978c0e",
+      "transform": "none; byte-exact"
+    }
+  ],
+  "shared_origin": "P091 uses the original lexical-only snapshot, renamed retrieval.py without changing bytes. P076, P096 and P055 each carry byte-identical copies of the later shared retrieval.Store engine. They are distinct packaged workflows, NOT independently trained models or custom UIs.",
+  "rights": "UNKNOWN_NOT_CLEARED; existing notice preserved, no new grant",
+  "acceptance_catalog_record": "91",
+  "production_changes": false,
+  "selected_test_modules": [
+    "test_lexical",
+    "test_metrics"
+  ],
+  "fixture_notice": "Existing synthetic fixture rights notice retained verbatim in corpus.json/LICENSE; no new rights assertion.",
+  "additional_characterization": "test_metrics.SearchMetricsContract.test_original_frozen_recall_ndcg_latency_and_acl_thresholds; retained synthetic corpus thresholds, no production changes"
+}
